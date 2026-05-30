@@ -1,0 +1,23 @@
+{
+  "name": "custom-openapi",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "tsx src/example.ts",
+    "generate": "tsx src/openapi.yaml.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.7.1",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "openapi-types": "^12.1.3",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3",
+    "yaml": "^2.9.0"
+  }
+}
